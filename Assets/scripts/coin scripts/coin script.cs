@@ -25,6 +25,7 @@ public class coinscript : MonoBehaviour
         this.gameObject.GetComponent<Animator>().Play("coin animation");
         Debug.Log(":");
         StartCoroutine(DestoryCoin());
+        uiscrupt.score++;
     }
     IEnumerator DestoryCoin()
     {
